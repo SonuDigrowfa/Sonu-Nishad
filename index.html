@@ -112,10 +112,72 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="assets/css/modern.css">
+
+  <style>
+    .portfolio-topbar {
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+    .portfolio-topbar .topbar-inner,
+    .portfolio-topbar .topbar-links,
+    .portfolio-topbar .topbar-location,
+    .portfolio-topbar a {
+      display: flex;
+      align-items: center;
+    }
+    .portfolio-topbar .topbar-inner {
+      min-height: 38px;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .portfolio-topbar .topbar-links { gap: 16px; }
+    .portfolio-topbar .topbar-location,
+    .portfolio-topbar a {
+      gap: 7px;
+      white-space: nowrap;
+    }
+    .portfolio-topbar a {
+      min-height: 38px;
+      color: var(--text);
+    }
+    .portfolio-topbar a:hover { text-decoration: underline; }
+    .portfolio-topbar a:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
+    .portfolio-topbar .topbar-location i { color: var(--accent-2); }
+    @media (max-width: 560px) {
+      .portfolio-topbar .topbar-links { gap: 10px; }
+      .portfolio-topbar a { padding-inline: 4px; }
+      .portfolio-topbar .topbar-email-address { display: none; }
+    }
+    @media (min-width: 561px) {
+      .portfolio-topbar .topbar-email-short { display: none; }
+    }
+  </style>
 </head>
 <body>
   <div class="bg-ambient"></div>
   <div class="bg-grid"></div>
+
+  <div class="portfolio-topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Delhi, India</span>
+      <div class="topbar-links">
+        <a href="mailto:sonunishad.digrowfa@gmail.com">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <span class="topbar-email-address">sonunishad.digrowfa@gmail.com</span>
+          <span class="topbar-email-short">Email</span>
+        </a>
+        <a href="https://wa.me/919716500069" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
 
   <!-- Navbar -->
   <header class="navbar">
